@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+ <meta charset="UTF-8">
+ <title>Ma bibliothèque</title>
+ <style>
+ body { font-family: sans-serif; padding: 20px; }
+ .poke-list { display: flex; flex-wrap: wrap; gap: 16px; }
+ .poke-card { width: 180px; padding: 12px; border: 2px solid #ddd; border-radius: 8px; }
+ .poke-card img { width: 100%; }
+ .poke-card.favorite { border-color: crimson; }
+ </style>
+ </head>
+ <body>
+ <h1>Ma bibliothèque de Pokemons</h1>
+ <p id="poke-count"></p>
+ <p id="favorite-count">0 favori</p>
+ <input type="text" id="search" placeholder="Rechercher un pokemon">
+ <div class="poke-list"></div>
+ <script src="script.js"></script>
+ </body>
+</html>
